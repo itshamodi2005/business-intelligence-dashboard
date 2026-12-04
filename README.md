@@ -42,7 +42,18 @@ python retail_benchmark.py --download
 
 The analysis excludes incomplete rows, zero quantities, non-positive prices and ambiguous positive cancellation rows. It retains duplicate-looking rows because their transaction identity cannot be established. Positive and negative line values are separated and reconciled with monthly totals using integer pence (rounded per line). Negative quantities may represent returns, cancellations or adjustments; they are not necessarily refunds. Positive invoice counts exclude negative-only invoices. No customer identifiers are ingested or published. The report includes aggregate monthly and country values only. These are descriptive transaction values, not audited revenue, profit or VAT accounting; the dataset contains no cost data.
 
-[Reproducible workflow](https://github.com/itshamodi2005/business-intelligence-dashboard/actions/workflows/retail-benchmark.yml). Results are not claimed until verified.
+[Reproducible workflow](https://github.com/itshamodi2005/business-intelligence-dashboard/actions/workflows/retail-benchmark.yml). [Verified run (2026-12-04)](https://github.com/itshamodi2005/business-intelligence-dashboard/actions/runs/47402211144), commit `4183702`.
+
+| Metric | Recorded value |
+| --- | ---: |
+| Source line items | 541,909 |
+| Included / excluded | 539,392 / 2,517 |
+| Distinct positive invoices | 19,960 |
+| Positive line value | GBP 10,666,684.54 |
+| Negative line value (absolute) | GBP 896,812.49 |
+| Net line value | GBP 9,769,872.05 |
+
+Dates: 2010-12-01 to 2011-12-09; the final month is partial. Values reconcile to monthly totals, but are not audited financial accounts. Archive SHA-256: `f5385cbb54bbebf7196389109c6b0621faab0c304e3702548165e71c84aede8b`.
 
 **Source:** Chen, D. (2015). *Online Retail* [Dataset]. UCI Machine Learning Repository. [DOI: 10.24432/C5BW33](https://doi.org/10.24432/C5BW33). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The report is derived from the source; the workbook is not redistributed.
 
