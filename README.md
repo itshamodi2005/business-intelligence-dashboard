@@ -1,5 +1,9 @@
 # Retail Intelligence | Business Intelligence Dashboard
 
+**[Live demo](https://mohamad-bi-dashboard.streamlit.app/)** (free host may need to wake up).
+
+[![Tests](https://github.com/itshamodi2005/business-intelligence-dashboard/actions/workflows/tests.yml/badge.svg)](https://github.com/itshamodi2005/business-intelligence-dashboard/actions/workflows/tests.yml)
+
 AI-assisted learning project demonstrating SQL-based business analytics and interactive reporting with Python, SQLite, pandas, Altair and Streamlit.
 
 ## Features
